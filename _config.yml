@@ -32,8 +32,9 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-# header_pages:
-#   - index.markdown
+header_pages:
+  - index.markdown
+  - self-care.markdown
 
 instagram_username: 
 
